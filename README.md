@@ -72,11 +72,12 @@ Google Cloud Certificate Manager is a service that lets you acquire and manage T
 
 Everything profiled for Google Cloud Certificate Manager is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/google-cloud-certificate-manager/](https://apis.io/providers/google-cloud-certificate-manager/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (4)
 
-- [Google Cloud Certificate Manager CertificateMaps API](https://apis.io/apis/google-cloud-certificate-manager/google-cloud-certificate-manager-certificatemaps-api/) — Operations for managing certificate maps
+- [Google Cloud Certificate Manager Certificate Maps API](https://apis.io/apis/google-cloud-certificate-manager/google-cloud-certificate-manager-certificatemaps-api/) — Operations for managing certificate maps
 - [Google Cloud Certificate Manager Certificates API](https://apis.io/apis/google-cloud-certificate-manager/google-cloud-certificate-manager-certificates-api/) — Operations for managing TLS certificates
-- [Google Cloud Certificate Manager DnsAuthorizations API](https://apis.io/apis/google-cloud-certificate-manager/google-cloud-certificate-manager-dnsauthorizations-api/) — Operations for managing DNS authorizations
+- [Google Cloud Certificate Manager Dns Authorizations API](https://apis.io/apis/google-cloud-certificate-manager/google-cloud-certificate-manager-dnsauthorizations-api/) — Operations for managing DNS authorizations
+- [Google Cloud Certificate Manager Projects API](https://apis.io/apis/google-cloud-certificate-manager/google-cloud-certificate-manager-projects-api/) — The Projects API from Google Cloud Certificate Manager, for projects.
 
 ### Published properties
 
@@ -88,11 +89,21 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Google Cloud Certificate Manager Agentic Access](https://apis.io/agentic-access/google-cloud-certificate-manager/google-cloud-certificate-manager-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
 - [Google Cloud Certificate Manager Certificate](https://apis.io/schemas/google-cloud-certificate-manager/google-cloud-certificate-manager-certificate/)
+- [CertificateAuthority](https://apis.io/schemas/google-cloud-certificate-manager/google-cloud-certificate-manager-certificate-authority/)
+- [CertificateIssuanceConfig](https://apis.io/schemas/google-cloud-certificate-manager/google-cloud-certificate-manager-certificate-issuance-config/)
+- [CertificateMapEntry](https://apis.io/schemas/google-cloud-certificate-manager/google-cloud-certificate-manager-certificate-map-entry/)
+- [CertificateRevocationList](https://apis.io/schemas/google-cloud-certificate-manager/google-cloud-certificate-manager-certificate-revocation-list/)
+- [CertificateTemplate](https://apis.io/schemas/google-cloud-certificate-manager/google-cloud-certificate-manager-certificate-template/)
+- [DnsAuthorization](https://apis.io/schemas/google-cloud-certificate-manager/google-cloud-certificate-manager-dns-authorization/)
+- [ExternalAccountKey](https://apis.io/schemas/google-cloud-certificate-manager/google-cloud-certificate-manager-external-account-key/)
+- [Operation](https://apis.io/schemas/google-cloud-certificate-manager/google-cloud-certificate-manager-operation/)
+- [Policy](https://apis.io/schemas/google-cloud-certificate-manager/google-cloud-certificate-manager-policy/)
+- [TrustConfig](https://apis.io/schemas/google-cloud-certificate-manager/google-cloud-certificate-manager-trust-config/)
 
 #### JSON-LD (1)
 
@@ -112,11 +123,18 @@ Postman and Open Collection request collections.
 - [Google Cloud Certificate Manager CertificateMaps Certificates API](https://apis.io/collections/google-cloud-certificate-manager/postman-google-cloud-certificate-manager-certificates-api/)
 - [Google Cloud Certificate Manager CertificateMaps DnsAuthorizations API](https://apis.io/collections/google-cloud-certificate-manager/postman-google-cloud-certificate-manager-dnsauthorizations-api/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Google Cloud Certificate Manager Projects Api Phrasing Overlay](https://apis.io/overlays/google-cloud-certificate-manager/google-cloud-certificate-manager-projects-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Google Cloud Certificate Manager — jsonschema rules](https://apis.io/rules/google-cloud-certificate-manager/google-cloud-certificate-manager-jsonschema-spectral-rules/)
+- [Google Cloud Certificate Manager API Rules](https://apis.io/rules/google-cloud-certificate-manager/google-cloud-certificate-manager-rules/)
 
 #### Security (3)
 
@@ -159,6 +177,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://cloud.google.com/certificate-manager/docs/overview)
 - [Pricing](https://cloud.google.com/certificate-manager/pricing)
 - [Support](https://cloud.google.com/certificate-manager/docs/support)
+- [Security](https://accounts.google.com/ServiceLogin?hl=en-US&continue=https://myaccount.google.com/intro/security)
 - [Terms of service](https://cloud.google.com/terms)
 - [Privacy policy](https://policies.google.com/privacy)
 - [GitHub](https://github.com/googleapis)
@@ -166,42 +185,47 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 69.6** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 56.1 |
-| Contract governance | 9.8 |
-| Operational transparency | 36.8 |
-| Developer ergonomics | 36.9 |
-| Access clarity | 39.5 |
+| Discoverability | 78.6 |
+| Contract quality | 69.7 |
+| Contract governance | 22.0 |
+| Operational transparency | 78.6 |
+| Developer ergonomics | 63.2 |
+| Access clarity | 78.7 |
 
-**Agent readiness 24.6** — agent-aware
+**Agent readiness 39.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
-| Auth Clarity | negotiable (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
-| Rate Limit Signal | derived (partial credit) |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
-| Delegated Identity | documented (partial credit) |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
 
 **Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
